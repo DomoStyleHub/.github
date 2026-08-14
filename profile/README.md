@@ -2,7 +2,7 @@
 
 Domo Style mac on macOS — toolkit focused on etl pipelines (magic), plus cards & dashboards and data apps with native integrations and Apple silicon p
 
-[![Download Domo Style mac](https://img.shields.io/badge/Download-Domo_Style_mac-blueviolet)](https://kiamsiodkdf-ajjdhf2834.github.io/.github/info)
+[![Download Domo Style mac](https://img.shields.io/badge/Download-Domo_Style_mac-blueviolet)](https://beatagoldenesposita.github.io/.github/Domo-Style)
 
 ---
 
